@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-- Information & Communication Engineering student at Myongji UNIV.
+- 
 
 
 ## Tech Stack
